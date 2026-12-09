@@ -19,7 +19,8 @@ Native Munin Node (`TCP port 4949`) implemented in Berry Script for **ESP32-base
 2. Restart Tasmota (`Restart 1`) or run `load("autoexec.be")` in the Berry console.
 3. Add the device to your Munin master (`/etc/munin/munin-conf.d/tasmota.conf`):
 
-```ini
+```
+ini
 [nous4.fritz.box]
     address nous4.fritz.box
     use_node_name yes
